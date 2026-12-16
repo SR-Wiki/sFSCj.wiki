@@ -35,4 +35,4 @@ First check Z pixel spacing and volume structure; then review the non-paraxial c
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCj)
+[Wiki home](https://github.com/SR-Wiki/sFSCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCj)

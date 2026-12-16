@@ -1,10 +1,10 @@
-# srFRCj Wiki
+# sFSCj Wiki
 
 **Fiji/ImageJ implementation of the single-acquisition sFRC/sFSC resolution-estimation framework.**
 
-Welcome to the **srFRCj** Wiki. This documentation provides an introduction to the method, an illustrated overview of the analysis workflow, and step-by-step guides to installation, example datasets, parameters, and interpretation of resolution estimates.
+Welcome to the **sFSCj** Wiki. This documentation provides an introduction to the method, an illustrated overview of the analysis workflow, and step-by-step guides to installation, example datasets, parameters, and interpretation of resolution estimates.
 
-**Explore:** [Getting started](https://github.com/SR-Wiki/srFRCj/wiki/Getting-Started) · [Method overview](https://github.com/SR-Wiki/srFRCj/wiki/Method-Overview) · [sFRC](https://github.com/SR-Wiki/srFRCj/wiki/sFRC) · [sFSC and DRI](https://github.com/SR-Wiki/srFRCj/wiki/sFSC-and-DRI) · [srFRC](https://github.com/SR-Wiki/srFRCj/wiki/srFRC)
+**Explore:** [Getting started](https://github.com/SR-Wiki/sFSCj/wiki/Getting-Started) · [Method overview](https://github.com/SR-Wiki/sFSCj/wiki/Method-Overview) · [sFRC](https://github.com/SR-Wiki/sFSCj/wiki/sFRC) · [sFSC and DRI](https://github.com/SR-Wiki/sFSCj/wiki/sFSC-and-DRI) · [srFRC](https://github.com/SR-Wiki/sFSCj/wiki/srFRC)
 
 ## Overview of the framework
 
@@ -17,7 +17,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 ### Framework schematic and representative applications
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/SR-Wiki/srFRCj/images/fig1.png" alt="Figure 1: single-frame FRC, anisotropic 3D FSC with DRI, and representative microscopy and local resolution mapping applications" width="760" />
+  <img src="https://raw.githubusercontent.com/wiki/SR-Wiki/sFSCj/images/fig1.png" alt="Figure 1: single-frame FRC, anisotropic 3D FSC with DRI, and representative microscopy and local resolution mapping applications" width="760" />
 </p>
 
 *Figure 1 | Single-acquisition resolution assessment framework.* **(a)** sFRC generates complementary 2D images by diagonal resampling, computes Fourier ring correlation, applies analytical correction, and determines a resolution cutoff. **(b)** sFSC generates complementary 3D observations and measures non-paraxial directional FSC cutoffs; **DRI** uses these measurements to infer anisotropic resolution. **(c–g)** Representative microscopy analyses and local-resolution mapping examples. The image is reproduced from `img/fig1.png` used in the project README. This Wiki includes its own copy at `images/fig1.png`.
@@ -30,7 +30,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 **Typical output:** an FRC curve with cutoff frequency and an estimated lateral resolution. For undersampled images, carefully distinguish direct cutoff measurements from estimates involving curve extrapolation.
 
-[Read the sFRC guide](https://github.com/SR-Wiki/srFRCj/wiki/sFRC)
+[Read the sFRC guide](https://github.com/SR-Wiki/sFSCj/wiki/sFRC)
 
 ### 2. sFSC and DRI — 3D anisotropic resolution
 
@@ -38,7 +38,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 **Typical output:** lateral and inferred axial resolution estimates, directional FSC information, and the fitting indicator `E_DRI`. The latter describes **model-fit consistency**, not the error relative to ground truth.
 
-[Read the sFSC and DRI guide](https://github.com/SR-Wiki/srFRCj/wiki/sFSC-and-DRI)
+[Read the sFSC and DRI guide](https://github.com/SR-Wiki/sFSCj/wiki/sFSC-and-DRI)
 
 ### 3. srFRC — spatially resolved resolution mapping
 
@@ -46,52 +46,52 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 **Typical output:** a spatial-resolution map and summary statistics over valid local estimates. Background or unavailable pixels must not be interpreted as a measured resolution of zero.
 
-[Read the srFRC guide](https://github.com/SR-Wiki/srFRCj/wiki/srFRC)
+[Read the srFRC guide](https://github.com/SR-Wiki/sFSCj/wiki/srFRC)
 
 ## How to get started
 
-### Step 1 — Install srFRCj
+### Step 1 — Install sFSCj
 
-Fiji/ImageJ with a Java and native-library configuration matched to the platform. Consult the repository README for platform-specific JavaCPP, ND4J, and OpenBLAS requirements. Follow the project-specific [installation and getting-started guide](https://github.com/SR-Wiki/srFRCj/wiki/Getting-Started).
+Fiji/ImageJ with a Java and native-library configuration matched to the platform. Consult the repository README for platform-specific JavaCPP, ND4J, and OpenBLAS requirements. Follow the project-specific [installation and getting-started guide](https://github.com/SR-Wiki/sFSCj/wiki/Getting-Started).
 
 ### Step 2 — Run an example
 
-Install the platform-matched plugin and runtime JARs into Fiji, open a compatible image or stack, and launch the relevant analysis from the srFRC plugin menu. Confirm pixel sizes in the dialog before running. Example data are available from the [shared example-data release](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip).
+Install the platform-matched plugin and runtime JARs into Fiji, open a compatible image or stack, and launch the relevant analysis from the srFRC plugin menu. Confirm pixel sizes in the dialog before running. Example data are available from the [shared example-data release](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip).
 
 ### Step 3 — Choose the analysis and sampling
 
-Images and stacks open in Fiji. Pixel-size fields may be initialized from **Image Properties**, but **the value entered in the plugin dialog takes precedence**; sampling uses **nm**. Confirm the sampling convention and whether you are using the **single-acquisition** or **paired-acquisition** mode. Use the [parameter reference](https://github.com/SR-Wiki/srFRCj/wiki/Parameters) for the available settings.
+Images and stacks open in Fiji. Pixel-size fields may be initialized from **Image Properties**, but **the value entered in the plugin dialog takes precedence**; sampling uses **nm**. Confirm the sampling convention and whether you are using the **single-acquisition** or **paired-acquisition** mode. Use the [parameter reference](https://github.com/SR-Wiki/sFSCj/wiki/Parameters) for the available settings.
 
 ### Step 4 — Interpret and report results
 
-Choose the specified FRC/FSC threshold (**1/7** or **3-sigma**), check sampling adequacy, and review the [results and interpretation guide](https://github.com/SR-Wiki/srFRCj/wiki/Results-and-Interpretation) before comparing outputs across experiments or implementations. For reproducible analysis, record settings, pixel sizes, software versions and any extrapolation or DRI fitting caveats.
+Choose the specified FRC/FSC threshold (**1/7** or **3-sigma**), check sampling adequacy, and review the [results and interpretation guide](https://github.com/SR-Wiki/sFSCj/wiki/Results-and-Interpretation) before comparing outputs across experiments or implementations. For reproducible analysis, record settings, pixel sizes, software versions and any extrapolation or DRI fitting caveats.
 
-[Fiji installation and plugin guide](https://github.com/SR-Wiki/srFRCj/wiki/Getting-Started) · [Parameter reference](https://github.com/SR-Wiki/srFRCj/wiki/Parameters)
+[Fiji installation and plugin guide](https://github.com/SR-Wiki/sFSCj/wiki/Getting-Started) · [Parameter reference](https://github.com/SR-Wiki/sFSCj/wiki/Parameters)
 
 ## Documentation map
 
 | Topic | Documentation |
 | --- | --- |
-| Installation and example data | [Getting started](https://github.com/SR-Wiki/srFRCj/wiki/Getting-Started) |
-| How the method works | [Scientific principles](https://github.com/SR-Wiki/srFRCj/wiki/Method-Overview) |
-| Global 2D resolution | [sFRC](https://github.com/SR-Wiki/srFRCj/wiki/sFRC) |
-| Anisotropic 3D resolution | [sFSC and DRI](https://github.com/SR-Wiki/srFRCj/wiki/sFSC-and-DRI) |
-| Local resolution maps | [srFRC](https://github.com/SR-Wiki/srFRCj/wiki/srFRC) |
-| All parameters and defaults | [Parameters](https://github.com/SR-Wiki/srFRCj/wiki/Parameters) |
-| Output interpretation and limitations | [Results and interpretation](https://github.com/SR-Wiki/srFRCj/wiki/Results-and-Interpretation) |
-| Common installation and runtime issues | [Troubleshooting](https://github.com/SR-Wiki/srFRCj/wiki/Troubleshooting) |
-| Reporting and reproducibility | [Reproducibility](https://github.com/SR-Wiki/srFRCj/wiki/Reproducibility) |
+| Installation and example data | [Getting started](https://github.com/SR-Wiki/sFSCj/wiki/Getting-Started) |
+| How the method works | [Scientific principles](https://github.com/SR-Wiki/sFSCj/wiki/Method-Overview) |
+| Global 2D resolution | [sFRC](https://github.com/SR-Wiki/sFSCj/wiki/sFRC) |
+| Anisotropic 3D resolution | [sFSC and DRI](https://github.com/SR-Wiki/sFSCj/wiki/sFSC-and-DRI) |
+| Local resolution maps | [srFRC](https://github.com/SR-Wiki/sFSCj/wiki/srFRC) |
+| All parameters and defaults | [Parameters](https://github.com/SR-Wiki/sFSCj/wiki/Parameters) |
+| Output interpretation and limitations | [Results and interpretation](https://github.com/SR-Wiki/sFSCj/wiki/Results-and-Interpretation) |
+| Common installation and runtime issues | [Troubleshooting](https://github.com/SR-Wiki/sFSCj/wiki/Troubleshooting) |
+| Reporting and reproducibility | [Reproducibility](https://github.com/SR-Wiki/sFSCj/wiki/Reproducibility) |
 
 ## Related implementations and manuscript
 
 Three implementations of the same underlying framework are maintained for different analysis environments:
 
-- [srFRCpy — Python](https://github.com/SR-Wiki/srFRCpy)
-- [srFRCm — MATLAB](https://github.com/SR-Wiki/srFRCm)
-- [srFRCj — Fiji/ImageJ](https://github.com/SR-Wiki/srFRCj)
+- [sFSCpy — Python](https://github.com/SR-Wiki/sFSCpy)
+- [sFSCm — MATLAB](https://github.com/SR-Wiki/sFSCm)
+- [sFSCj — Fiji/ImageJ](https://github.com/SR-Wiki/sFSCj)
 
 This project accompanies the manuscript **Single-acquisition estimation of anisotropic 3D resolution in super-resolution fluorescence microscopy**. Final bibliographic details and DOI will be added after publication. The manuscript also discusses broader method developments; this Wiki documents the three **currently exposed software analysis modes** (sFRC, sFSC/DRI and srFRC), without implying that a standalone srFSC entry point is available in all repositories.
 
-> **Development status:** This repository is still in heavy development. If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/srFRCj/issues).
+> **Development status:** This repository is still in heavy development. If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/sFSCj/issues).
 
-[Repository](https://github.com/SR-Wiki/srFRCj) · [README](https://github.com/SR-Wiki/srFRCj#readme) · [Documentation index](https://github.com/SR-Wiki/srFRCj/wiki/Home)
+[Repository](https://github.com/SR-Wiki/sFSCj) · [README](https://github.com/SR-Wiki/sFSCj#readme) · [Documentation index](https://github.com/SR-Wiki/sFSCj/wiki/Home)

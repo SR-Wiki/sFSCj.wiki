@@ -30,4 +30,4 @@ Review the absolute background intensity threshold (0–255 scale) and the sampl
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCj)
+[Wiki home](https://github.com/SR-Wiki/sFSCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCj)

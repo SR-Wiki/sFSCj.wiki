@@ -29,4 +29,4 @@ For direct raw-image analysis, sFRC's internal diagonal sampling reduces spatial
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCj)
+[Wiki home](https://github.com/SR-Wiki/sFSCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCj)

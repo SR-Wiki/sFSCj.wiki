@@ -1,6 +1,6 @@
 # Getting started — Fiji/ImageJ
 
-This guide describes the **srFRCj** GUI plugin for Fiji/ImageJ.
+This guide describes the **sFSCj** GUI plugin for Fiji/ImageJ.
 
 ## Choose the build for your platform
 
@@ -8,9 +8,9 @@ The README lists prebuilt plugin JARs and separate native-dependency archives. *
 
 | Platform | Plugin JAR | Native dependencies |
 | --- | --- | --- |
-| Windows x86_64 | [JAR](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-windows-x86_64/plugins/srFRCJ_-0.1.11.jar) | [ZIP](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-windows-x86_64/jars.zip) |
-| Linux x86_64 | [JAR](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-linux-x86_64/plugins/srFRCJ_-0.1.11.jar) | [ZIP](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-linux-x86_64/jars.zip) |
-| macOS Apple Silicon | [JAR](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-macosx-arm64/plugins/srFRCJ_-0.1.11.jar) | [ZIP](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-macosx-arm64/jars.zip) |
+| Windows x86_64 | [JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/plugins/sFSCj_-0.1.11.jar) | [ZIP](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/jars.zip) |
+| Linux x86_64 | [JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/plugins/sFSCj_-0.1.11.jar) | [ZIP](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/jars.zip) |
+| macOS Apple Silicon | [JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/plugins/sFSCj_-0.1.11.jar) | [ZIP](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/jars.zip) |
 
 The project documents Java 8+ for its Windows/Linux stack and Java 11+ for its ARM64 macOS stack. The listed Windows test platform is Windows 10, ImageJ 1.54p and Java 21.0.7.
 
@@ -51,8 +51,8 @@ The plugin may populate its Pixel Size fields from **Image → Properties**. The
 
 ## Demo datasets
 
-Download and extract the [example data](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip). For screenshots and the existing step-by-step plugin guide, see [Plugin features and usage](https://github.com/SR-Wiki/srFRCj/blob/main/docs/pluginFeatures.md).
+Download and extract the [example data](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip). For screenshots and the existing step-by-step plugin guide, see [Plugin features and usage](https://github.com/SR-Wiki/sFSCj/blob/main/docs/pluginFeatures.md).
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCj)
+[Wiki home](https://github.com/SR-Wiki/sFSCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCj)

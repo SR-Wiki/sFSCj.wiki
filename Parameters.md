@@ -24,8 +24,8 @@ Inputs are controlled through **plugin dialogs**, not Python or MATLAB function 
 
 **`Image Properties` is the correct Fiji term.** Values entered/confirmed in the plugin dialog take precedence over the initial metadata-derived values. sFRC/srFRC Batch OFF uses the **currently active frame**, not necessarily the first. `Monitor Changes` forces Batch OFF for srFRC.
 
-See [advancedParameters.md](https://github.com/SR-Wiki/srFRCj/blob/main/docs/advancedParameters.md) and the [illustrated plugin guide](https://github.com/SR-Wiki/srFRCj/blob/main/docs/pluginFeatures.md).
+See [advancedParameters.md](https://github.com/SR-Wiki/sFSCj/blob/main/docs/advancedParameters.md) and the [illustrated plugin guide](https://github.com/SR-Wiki/sFSCj/blob/main/docs/pluginFeatures.md).
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCj)
+[Wiki home](https://github.com/SR-Wiki/sFSCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCj)

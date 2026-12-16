@@ -32,8 +32,8 @@ When Batch is ON and Monitor is OFF, the plugin is designed to show a **Float32 
 - Per-frame summary output includes **mean/min/max** resolution, rFRC value, and the **absolute background intensity threshold**.
 - Numeric foreground statistics are computed on the analysis grid before display interpolation, so displayed map means need not exactly reproduce summary means.
 
-There is no separate Plot toggle for the basic sFRC or srFRC GUI. See the [illustrated guide](https://github.com/SR-Wiki/srFRCj/blob/main/docs/pluginFeatures.md) for screenshots.
+There is no separate Plot toggle for the basic sFRC or srFRC GUI. See the [illustrated guide](https://github.com/SR-Wiki/sFSCj/blob/main/docs/pluginFeatures.md) for screenshots.
 
 ---
 
-[Wiki home](https://github.com/SR-Wiki/srFRCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/srFRCj)
+[Wiki home](https://github.com/SR-Wiki/sFSCj/wiki/Home) · [Repository](https://github.com/SR-Wiki/sFSCj)
