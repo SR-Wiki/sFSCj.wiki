@@ -1,6 +1,6 @@
 # sFSC and DRI — anisotropic 3D resolution
 
-With a volume open in Fiji, select **Plugins → srFRC → sFSC**. This tool provides a lateral resolution and a DRI-inferred axial resolution using directional FSC measurements.
+With a volume open in Fiji, select **Plugins → sFSCJ → sFSC**. This tool provides a lateral resolution and a DRI-inferred axial resolution using directional FSC measurements.
 
 ## Input volumes
 

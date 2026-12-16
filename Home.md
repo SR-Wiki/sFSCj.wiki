@@ -50,13 +50,13 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
 
 ## How to get started
 
-### Step 1 — Install sFSCj
+### Step 1 — Install sFSCJ
 
 Fiji/ImageJ with a Java and native-library configuration matched to the platform. Consult the repository README for platform-specific JavaCPP, ND4J, and OpenBLAS requirements. Follow the project-specific [installation and getting-started guide](https://github.com/SR-Wiki/sFSCj/wiki/Getting-Started).
 
 ### Step 2 — Run an example
 
-Install the platform-matched plugin and runtime JARs into Fiji, open a compatible image or stack, and launch the relevant analysis from the srFRC plugin menu. Confirm pixel sizes in the dialog before running. Example data are available from the [shared example-data release](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip).
+Install the platform-matched plugin and runtime JARs into Fiji, open a compatible image or stack, and launch the relevant analysis from the sFSCJ plugin menu. Confirm pixel sizes in the dialog before running. Example data are available from the [shared example-data release](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip).
 
 ### Step 3 — Choose the analysis and sampling
 

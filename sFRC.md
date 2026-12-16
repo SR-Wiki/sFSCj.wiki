@@ -1,6 +1,6 @@
 # sFRC — global 2D resolution
 
-Choose **Plugins → srFRC → sFRC** with a 2D image or frame stack open.
+Choose **Plugins → sFSCJ → sFRC** with a 2D image or frame stack open.
 
 ## Dialog essentials
 

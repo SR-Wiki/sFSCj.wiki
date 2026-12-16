@@ -1,6 +1,6 @@
 # srFRC — spatially resolved resolution maps
 
-Open a 2D image or time/frame stack and choose **Plugins → srFRC → srFRC - resolution mapping**.
+Open a 2D image or time/frame stack and choose **Plugins → sFSCJ → srFRC - resolution mapping**.
 
 ## Main dialog
 

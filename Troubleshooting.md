@@ -2,7 +2,7 @@
 
 ## Plugin is missing from the menu
 
-Confirm the plugin JAR is in `Fiji.app/plugins/` and restart Fiji. Menu paths are `Plugins → srFRC → sFRC`, `sFSC`, and `srFRC - resolution mapping`.
+Confirm the plugin JAR is in `Fiji.app/plugins/` and restart Fiji. Menu paths are `Plugins → sFSCJ → sFRC`, `sFSC`, and `srFRC - resolution mapping`.
 
 ## `UnsatisfiedLinkError`, JavaCPP, ND4J or OpenBLAS loading error
 
